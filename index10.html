@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adsmanager.com — Campaign Workspace</title>
+<style>
+:root{--navy:#101b35;--blue:#2463eb;--ink:#17233c;--muted:#718096;--bg:#f4f7fb;--line:#e5eaf2;--white:#fff;--green:#13865b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:flex;min-height:100vh}.sidebar{width:248px;background:var(--navy);color:#d8e2f5;padding:24px 16px;display:flex;flex-direction:column;flex-shrink:0}.brand{font-size:21px;font-weight:800;color:#fff;letter-spacing:-.6px;padding:5px 10px 28px}.brand span{color:#72a2ff}.navlabel{font-size:10px;letter-spacing:1.5px;color:#8293b5;padding:12px 12px 8px;font-weight:800}.nav button{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;color:#c4d0e6;text-align:left;padding:12px;border-radius:9px;margin:2px 0;font-size:13px}.nav button.active,.nav button:hover{background:#243657;color:white}.ico{width:19px;text-align:center;font-size:16px}.sidebottom{margin-top:auto;padding:14px 11px;border-top:1px solid #2b3b59;font-size:12px;color:#aab9d2;line-height:1.6}.main{min-width:0;flex:1}.topbar{height:72px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.crumb{font-size:13px;color:var(--muted)}.topright{display:flex;align-items:center;gap:16px;font-size:12px;color:var(--muted)}.avatar{width:34px;height:34px;border-radius:50%;background:#e8efff;color:var(--blue);display:grid;place-items:center;font-weight:800}.content{max-width:1240px;margin:auto;padding:30px 34px 50px}.welcome{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:24px}.eyebrow{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.h1{font-size:27px;letter-spacing:-.8px;margin:6px 0}.sub{font-size:13px;color:var(--muted)}.btn{border:0;border-radius:8px;padding:11px 16px;background:var(--blue);color:white;font-weight:700;font-size:12px;box-shadow:0 5px 12px #2463eb22}.btn:hover{background:#174fc7}.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line);box-shadow:none}.btn.small{padding:8px 11px}.notice{background:#edf4ff;border:1px solid #d8e7ff;color:#36527f;padding:11px 14px;border-radius:9px;font-size:11px;margin-bottom:20px}.notice strong{color:#1c4eaa}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:20px}.stat,.panel{background:white;border:1px solid var(--line);border-radius:12px}.stat{padding:17px}.stathead{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.statnum{font-size:25px;font-weight:800;margin:13px 0 5px;letter-spacing:-.5px}.trend{font-size:10px;color:var(--green)}.layout{display:grid;grid-template-columns:1.55fr 1fr;gap:16px}.panel{padding:19px;margin-bottom:16px}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.paneltitle{font-size:14px;font-weight:800}.muted{font-size:11px;color:var(--muted)}.campaign{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid #eef1f6}.campaign:first-of-type{border-top:0}.thumb{width:42px;height:42px;border-radius:9px;background:linear-gradient(135deg,#dce9ff,#8fb4ff);display:grid;place-items:center;font-size:19px}.campinfo{flex:1;min-width:0}.campname{font-size:12px;font-weight:750;margin-bottom:4px}.campmeta{font-size:10px;color:var(--muted)}.status{font-size:10px;font-weight:700;border-radius:20px;padding:5px 9px;background:#fff5df;color:#9a6810;white-space:nowrap}.status.draft{background:#eef1f5;color:#64748b}.status.active{background:#e6f7ef;color:#13865b}.mini{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid #eef1f6;font-size:11px}.mini b{font-size:12px}.barrow{display:flex;align-items:end;gap:10px;height:128px;padding:8px 5px 0;border-bottom:1px solid var(--line)}.barcol{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:7px}.bar{width:65%;max-width:30px;background:linear-gradient(180deg,#6ea0ff,#2463eb);border-radius:5px 5px 0 0}.barcol span{font-size:9px;color:var(--muted)}.page{display:none}.page.show{display:block}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:700;color:#526078}.field input,.field select,.field textarea{border:1px solid #dce3ed;border-radius:8px;padding:11px 12px;background:#fff;color:var(--ink);outline:none;font-size:12px}.field textarea{min-height:90px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#7ba5ff;box-shadow:0 0 0 3px #2463eb12}.formactions{display:flex;gap:9px;margin-top:18px}.empty{padding:32px;text-align:center;color:var(--muted);font-size:12px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:550px}th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #edf0f5;font-size:11px}th{color:var(--muted);font-weight:700;background:#fafbfd}.country{display:inline-block;padding:5px 8px;background:#f0f4fb;border-radius:5px;margin:3px;font-size:10px}.toast{position:fixed;right:22px;bottom:22px;background:#14213b;color:white;padding:13px 17px;border-radius:9px;box-shadow:0 10px 30px #10204033;font-size:12px;display:none;z-index:9}.mobilemenu{display:none}.menu-backdrop{display:none}.backbtn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:8px 11px;font-size:12px;font-weight:700}.backbtn:hover{background:#f4f7fb}
+@media(max-width:900px){.sidebar{width:210px}.content{padding:24px 20px}.topbar{padding:0 20px}.grid{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}}
+@media(max-width:620px){.sidebar{display:flex;position:fixed;z-index:30;top:0;left:0;bottom:0;width:min(82vw,300px);height:100dvh;overflow-y:auto;transform:translateX(-105%);transition:transform .25s ease;background:rgba(16,27,53,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-right:1px solid rgba(255,255,255,.18);box-shadow:12px 0 36px rgba(8,18,38,.22)}body.menu-open .sidebar{transform:translateX(0)}.sidebar .nav button{color:#62e6a7;font-weight:750}.sidebar .nav button.active,.sidebar .nav button:hover{background:rgba(52,211,153,.17);color:#a7f3d0}.sidebar .navlabel{color:#b1c9bd}.sidebar .sidebottom{color:#d1e7db;border-color:rgba(255,255,255,.2)}.sidebar .sidebottom span{color:#a8c9b8!important}.menu-backdrop{display:block;position:fixed;inset:0;z-index:25;background:rgba(8,15,30,.28);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}body.menu-open .menu-backdrop{opacity:1;visibility:visible}.topbar{height:60px;padding:0 16px}.mobilemenu{display:inline-block;border:0;background:white;color:var(--green);font-size:22px;padding:7px 9px;border-radius:8px}.content{padding:22px 14px 40px}.welcome{align-items:flex-start;flex-direction:column}.h1{font-size:23px}.grid{gap:9px}.stat{padding:13px}.statnum{font-size:21px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.topright .hide{display:none}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+#authGate{position:fixed;inset:0;z-index:1000;background:#f4f7fb;display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto}
+.auth-card{width:min(100%,430px);background:#fff;border:1px solid #e5eaf2;border-radius:18px;padding:26px;box-shadow:0 18px 55px #10204018}
+.auth-brand{font-size:25px;font-weight:850;color:#101b35;margin-bottom:8px}.auth-brand span{color:#2463eb}
+.auth-tabs{display:flex;gap:8px;margin:20px 0}.auth-tabs button{flex:1;border:1px solid #e5eaf2;border-radius:8px;padding:11px;background:#fff;color:#526078;font-weight:700}
+.auth-tabs button.active{background:#2463eb;color:#fff;border-color:#2463eb}
+.auth-field{display:flex;flex-direction:column;gap:6px;margin:13px 0}.auth-field label{font-size:12px;font-weight:700;color:#526078}.auth-field input{width:100%;padding:12px;border:1px solid #dce3ed;border-radius:8px;font-size:14px}
+.auth-submit{width:100%;border:0;border-radius:8px;padding:13px;background:#2463eb;color:#fff;font-weight:800;margin-top:8px}
+.auth-muted{font-size:12px;color:#718096;line-height:1.5}.auth-message{font-size:12px;margin-top:12px;line-height:1.5;white-space:pre-wrap}
+#authGate[hidden]{display:none!important}.account-actions{display:flex;align-items:center;gap:10px}.logout-btn{border:1px solid #e5eaf2;background:#fff;border-radius:8px;padding:8px 10px;color:#17233c;font-size:11px;font-weight:700}
+</style>
+</head>
+<body>
+
+<div id="authGate">
+ <div class="auth-card">
+  <div class="auth-brand">Adsmanager<span>.com</span></div>
+  <div class="auth-muted">Sign in or create an account to access your advertising workspace.</div>
+  <div class="auth-tabs">
+   <button id="loginTab" class="active" type="button" onclick="setAuthMode('login')">Login</button>
+   <button id="signupTab" type="button" onclick="setAuthMode('signup')">Create account</button>
+  </div>
+  <form id="authForm">
+   <div class="auth-field" id="nameField" hidden><label for="authName">Full name</label><input id="authName" autocomplete="name" placeholder="Your name"></div>
+   <div class="auth-field"><label for="authEmail">Email address</label><input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+   <div class="auth-field"><label for="authPassword">Password</label><input id="authPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></div>
+   <button class="auth-submit" id="authSubmit" type="submit">Login</button>
+  </form>
+  <button id="resetPassword" type="button" style="border:0;background:transparent;color:#2463eb;font-size:12px;font-weight:700;margin-top:14px;padding:0">Forgot password?</button>
+  <div id="authMessage" class="auth-message" role="status"></div>
+  <p class="auth-muted" style="margin-top:18px">Your account is protected by Supabase authentication. Never share your password.</p>
+ </div>
+</div>
+
+<div class="app" id="mainApp" style="display:none">
+<aside class="sidebar">
+ <div class="brand">Adsmanager<span>.com</span></div>
+ <div class="navlabel">WORKSPACE</div>
+ <nav class="nav">
+  <button class="active" data-page="overview"><span class="ico">▦</span>Overview</button>
+  <button data-page="campaigns"><span class="ico">◫</span>Campaigns</button>
+  <button data-page="create"><span class="ico">＋</span>Create an Ad</button>
+  <button data-page="analytics"><span class="ico">▥</span>Analytics</button>
+ </nav>
+ <div class="navlabel">MANAGEMENT</div>
+ <nav class="nav">
+  <button data-page="audience"><span class="ico">◎</span>Target Audience</button>
+  <button data-page="billing"><span class="ico">▤</span>Plans & Pricing</button>
+ </nav>
+ <div class="sidebottom">Zangi Ads workspace<br><span style="color:#7f91b3">Independent campaign showcase</span></div>
+</aside>
+<div class="menu-backdrop" onclick="closeMobileMenu()" aria-hidden="true"></div>
+<main class="main">
+ <header class="topbar"><div style="display:flex;align-items:center;gap:12px"><button class="backbtn" type="button" onclick="goBack()">← Back</button><button class="mobilemenu" type="button" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMobileMenu()">☰</button><div class="crumb">Workspace / <b id="crumb">Overview</b></div></div><div class="topright account-actions"><span class="hide" id="signedInEmail">ACCOUNT</span><button class="logout-btn" type="button" onclick="signOut()">Log out</button><div class="avatar">A</div></div></header>
+ <div class="content">
+  <section class="page show" id="overview">
+   <div class="welcome"><div><div class="eyebrow">Campaign workspace</div><div class="h1">Welcome to Adsmanager.com</div><div class="sub">Plan, organise and monitor your Zangi advertising campaigns.</div></div><button class="btn" onclick="showPage('create')">＋ Create new ad</button></div>
+   <div class="notice"><strong>Demonstration workspace:</strong> Campaigns and performance figures shown here are sample data. Creating an entry saves it in this browser only; nothing is submitted to Zangi or any advertising network.</div>
+   <div class="grid">
+    <div class="stat"><div class="stathead">Total campaigns <span>◫</span></div><div class="statnum" id="totalCount">12</div><div class="trend">Campaign records</div></div>
+    <div class="stat"><div class="stathead">Sample impressions <span>◉</span></div><div class="statnum">48.2K</div><div class="trend">Illustrative data</div></div>
+    <div class="stat"><div class="stathead">Sample clicks <span>↗</span></div><div class="statnum">3,846</div><div class="trend">Illustrative data</div></div>
+    <div class="stat"><div class="stathead">Countries targeted <span>◎</span></div><div class="statnum">08</div><div class="trend">Across sample campaigns</div></div>
+   </div>
+   <div class="layout">
+    <div class="panel"><div class="panelhead"><div class="paneltitle">Recent campaigns</div><button class="btn secondary small" onclick="showPage('campaigns')">View all</button></div><div id="recentList"></div></div>
+    <div><div class="panel"><div class="panelhead"><div class="paneltitle">Performance snapshot</div><span class="muted">Sample · 7 days</span></div><div class="barrow"><div class="barcol"><div class="bar" style="height:40%"></div><span>MON</span></div><div class="barcol"><div class="bar" style="height:62%"></div><span>TUE</span></div><div class="barcol"><div class="bar" style="height:48%"></div><span>WED</span></div><div class="barcol"><div class="bar" style="height:82%"></div><span>THU</span></div><div class="barcol"><div class="bar" style="height:66%"></div><span>FRI</span></div><div class="barcol"><div class="bar" style="height:95%"></div><span>SAT</span></div><div class="barcol"><div class="bar" style="height:72%"></div><span>SUN</span></div></div><div class="muted" style="margin-top:12px">Illustrative activity trend, not live platform reporting.</div></div>
+    <div class="panel"><div class="panelhead"><div class="paneltitle">Quick actions</div></div><button class="btn secondary" style="width:100%;margin-bottom:8px" onclick="showPage('create')">＋ Prepare an ad campaign</button><button class="btn secondary" style="width:100%" onclick="showPage('audience')">◎ Explore target countries</button></div></div>
+   </div>
+  </section>
+  <section class="page" id="campaigns"><div class="welcome"><div><div class="eyebrow">Campaign library</div><div class="h1">Your campaigns</div><div class="sub">Review campaign drafts and demonstration records.</div></div><button class="btn" onclick="showPage('create')">＋ Create new ad</button></div><div class="notice"><strong>Demo mode:</strong> These are locally stored campaign entries, not live Zangi advertisements.</div><div class="panel"><div class="panelhead"><div class="paneltitle">All campaigns</div><span class="muted" id="campaignCount">12 records</span></div><div id="allList"></div></div></section>
+  <section class="page" id="create"><div class="welcome"><div><div class="eyebrow">Campaign builder</div><div class="h1">Prepare a new ad</div><div class="sub">Add campaign details to your local workspace.</div></div></div><div class="notice"><strong>Preview only:</strong> Submitting this form creates a local campaign record. It does not publish or send an advertisement.</div><div class="panel"><div class="paneltitle" style="margin-bottom:18px">Campaign information</div><form id="adForm"><div class="formgrid">
+   <div class="field full"><label>Campaign title *</label><input id="adTitle" required placeholder="e.g. Global Connections — December Campaign"></div>
+   <div class="field"><label>Ad category</label><select id="category"><option>Brand awareness</option><option>Community promotion</option><option>Product promotion</option><option>Service promotion</option><option>Leads</option><option>Other</option></select></div>
+   <div class="field"><label>Target country *</label><select id="country"><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Germany</option><option>Thailand</option><option>France</option><option>Australia</option><option>Nigeria</option><option>Multiple countries</option></select></div>
+   <div class="field full" id="leadDetails" style="display:none">
+    <div class="formgrid">
+     <div class="field"><label>Lead destination link</label><input id="leadLink" type="url" placeholder="Paste your website or landing page link"></div>
+     <div class="field"><label>Contact phone number</label><input id="leadPhone" type="tel" placeholder="Paste phone number"></div>
+    </div>
+   </div>
+   <div class="field"><label>Campaign budget *</label><input id="budget" required placeholder="e.g. ₦15,000"></div>
+   <div class="field"><label>Campaign duration</label><select id="duration"><option>1 day</option><option>2 days</option><option>4 days</option><option>7 days</option><option>14 days</option><option>30 days</option></select></div>
+   <div class="field full"><label>Ad description *</label><textarea id="description" required placeholder="Write the message or description for your proposed advertisement..."></textarea></div>
+  </div><div class="formactions"><button class="btn" type="submit">Save campaign draft</button><button class="btn secondary" type="reset">Clear form</button></div></form></div></section>
+  <section class="page" id="analytics"><div class="welcome"><div><div class="eyebrow">Reporting centre</div><div class="h1">Campaign analytics</div><div class="sub">A visual overview using illustrative demonstration metrics.</div></div></div><div class="notice"><strong>Sample reporting only:</strong> No live Zangi delivery, reach, clicks or conversion data is connected.</div><div class="grid"><div class="stat"><div class="stathead">Impressions</div><div class="statnum">48,216</div><div class="trend">Sample metric</div></div><div class="stat"><div class="stathead">Clicks</div><div class="statnum">3,846</div><div class="trend">Sample metric</div></div><div class="stat"><div class="stathead">Engagement rate</div><div class="statnum">7.98%</div><div class="trend">Sample metric</div></div><div class="stat"><div class="stathead">Campaigns</div><div class="statnum" id="analyticsCount">12</div><div class="trend">Local records + examples</div></div></div><div class="panel"><div class="panelhead"><div class="paneltitle">Weekly activity overview</div><span class="muted">Illustrative</span></div><div class="barrow" style="height:190px"><div class="barcol"><div class="bar" style="height:34%"></div><span>MON</span></div><div class="barcol"><div class="bar" style="height:55%"></div><span>TUE</span></div><div class="barcol"><div class="bar" style="height:43%"></div><span>WED</span></div><div class="barcol"><div class="bar" style="height:78%"></div><span>THU</span></div><div class="barcol"><div class="bar" style="height:63%"></div><span>FRI</span></div><div class="barcol"><div class="bar" style="height:93%"></div><span>SAT</span></div><div class="barcol"><div class="bar" style="height:70%"></div><span>SUN</span></div></div></div></section>
+  <section class="page" id="audience"><div class="welcome"><div><div class="eyebrow">Audience planning</div><div class="h1">Target countries</div><div class="sub">Choose the markets you may want to plan campaigns for.</div></div></div><div class="panel"><div class="paneltitle">Available markets</div><p class="muted">Country selection here is for planning only. Availability and advertising rules depend on the actual platform and campaign.</p><div style="margin-top:18px"><span class="country">🇺🇸 United States</span><span class="country">🇬🇧 United Kingdom</span><span class="country">🇨🇦 Canada</span><span class="country">🇩🇪 Germany</span><span class="country">🇹🇭 Thailand</span><span class="country">🇫🇷 France</span><span class="country">🇦🇺 Australia</span><span class="country">🇳🇬 Nigeria</span><span class="country">🌍 Other markets</span></div></div></section>
+  <section class="page" id="billing"><div class="welcome"><div><div class="eyebrow">Service packages</div><div class="h1">Plans & pricing</div><div class="sub">Example service packages for your advertising agency.</div></div></div><div class="notice">Prices below are editable examples for presentation. They are not payments processed by this demo website.</div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))"><div class="panel"><div class="eyebrow">Starter</div><div class="statnum">₦5,000</div><div class="muted">1-day ad service</div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><div class="muted">Campaign preparation<br><br>Basic audience planning</div><button class="btn secondary" style="margin-top:18px;width:100%" onclick="toast('Contact the service provider to request this package.')">Enquire</button></div><div class="panel"><div class="eyebrow">Standard</div><div class="statnum">₦7,000</div><div class="muted">2-day ad service</div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><div class="muted">Campaign preparation<br><br>Audience planning</div><button class="btn secondary" style="margin-top:18px;width:100%" onclick="toast('Contact the service provider to request this package.')">Enquire</button></div><div class="panel"><div class="eyebrow">Growth</div><div class="statnum">₦10,000</div><div class="muted">4-day ad service</div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><div class="muted">Campaign preparation<br><br>Campaign support</div><button class="btn secondary" style="margin-top:18px;width:100%" onclick="toast('Contact the service provider to request this package.')">Enquire</button></div><div class="panel"><div class="eyebrow">Premium</div><div class="statnum">₦15,000</div><div class="muted">7-day ad service</div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><div class="muted">Campaign preparation<br><br>Extended support</div><button class="btn secondary" style="margin-top:18px;width:100%" onclick="toast('Contact the service provider to request this package.')">Enquire</button></div></div></section>
+ </div>
+</main></div><div class="toast" id="toast"></div>
+<script>
+const samples=[
+ {title:"Global Connections — UK",country:"United Kingdom",category:"Community promotion",status:"Active",duration:"7 days"},
+ {title:"Premium Services — USA",country:"United States",category:"Service promotion",status:"Under review",duration:"4 days"},
+ {title:"Brand Awareness — Canada",country:"Canada",category:"Brand awareness",status:"Draft",duration:"2 days"},
+ {title:"Thailand Audience Campaign",country:"Thailand",category:"Product promotion",status:"Active",duration:"7 days"}
+];
+let campaigns=[...samples];
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(()=>t.style.display='none',3000)}
+let pageHistory=['overview'];
+function closeMobileMenu(){document.body.classList.remove('menu-open');const trigger=document.querySelector('.mobilemenu');if(trigger){trigger.setAttribute('aria-expanded','false');trigger.setAttribute('aria-label','Open navigation menu');}}
+function toggleMobileMenu(){const open=!document.body.classList.contains('menu-open');document.body.classList.toggle('menu-open',open);const trigger=document.querySelector('.mobilemenu');trigger.setAttribute('aria-expanded',String(open));trigger.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobileMenu();});
+function showPage(id,fromBack=false){closeMobileMenu();const current=document.querySelector('.page.show')?.id;if(current&&current!==id&&!fromBack){pageHistory.push(current);}document.querySelectorAll('.page').forEach(p=>p.classList.toggle('show',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=({overview:'Overview',campaigns:'Campaigns',create:'Create an Ad',analytics:'Analytics',audience:'Target Audience',billing:'Plans & Pricing'})[id];if(id==='campaigns')renderCampaigns();window.scrollTo({top:0,behavior:'smooth'})}
+function goBack(){if(pageHistory.length>1){pageHistory.pop();showPage(pageHistory[pageHistory.length-1],true);}else{showPage('overview',true);}}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function statusClass(s){return s==='Active'?'active':s==='Draft'?'draft':''}
+function item(c){return `<div class="campaign"><div class="thumb">▣</div><div class="campinfo"><div class="campname">${escapeHtml(c.title)}</div><div class="campmeta">${escapeHtml(c.country)} · ${escapeHtml(c.category||'Campaign')} · ${escapeHtml(c.duration||'')}</div></div><span class="status ${statusClass(c.status)}">${escapeHtml(c.status)}</span></div>`}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+function renderCampaigns(){document.getElementById('recentList').innerHTML=campaigns.slice(0,4).map(item).join('');document.getElementById('allList').innerHTML=campaigns.map(item).join('');document.getElementById('campaignCount').textContent=campaigns.length+' records';document.getElementById('totalCount').textContent=12+campaigns.length-samples.length;document.getElementById('analyticsCount').textContent=12+campaigns.length-samples.length}
+const categorySelect=document.getElementById('category');
+const leadDetails=document.getElementById('leadDetails');
+function toggleLeadDetails(){const show=categorySelect.value==='Leads';leadDetails.style.display=show?'block':'none';document.getElementById('leadLink').required=false;document.getElementById('leadPhone').required=false;}
+categorySelect.addEventListener('change',toggleLeadDetails);
+toggleLeadDetails();
+document.getElementById('adForm').addEventListener('submit',e=>{e.preventDefault();const title=document.getElementById('adTitle').value.trim(),description=document.getElementById('description').value.trim();if(!title||!description)return;const budget=document.getElementById('budget').value.trim();if(!budget){document.getElementById('budget').focus();toast('Please enter a campaign budget.');return;}const category=document.getElementById('category').value;const leadLink=document.getElementById('leadLink').value.trim();const leadPhone=document.getElementById('leadPhone').value.trim();if(category==='Leads'&&!leadLink&&!leadPhone){document.getElementById('leadLink').focus();toast('For Leads, provide either a link or a phone number.');return;}campaigns.unshift({title,country:document.getElementById('country').value,category:document.getElementById('category').value,status:'Draft',duration:document.getElementById('duration').value,description,budget,leadLink,leadPhone});renderCampaigns();e.target.reset();toast('Campaign draft saved in this browser.');showPage('campaigns')});
+renderCampaigns();
+
+// Supabase Auth configuration. The publishable key is intended for browser use.
+const ADSMANAGER_SUPABASE_URL = 'https://snprehfyjhdtizefbxwa.supabase.co';
+const ADSMANAGER_SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_zWmc1EqBbnOt_GRIGQk_gQ_CN-XtBYW';
+const adsmanagerSupabase = window.supabase.createClient(
+  ADSMANAGER_SUPABASE_URL,
+  ADSMANAGER_SUPABASE_PUBLISHABLE_KEY
+);
+let authMode = 'login';
+
+function authMessage(message, isError=false) {
+  const el = document.getElementById('authMessage');
+  el.textContent = message;
+  el.style.color = isError ? '#b42318' : '#13865b';
+}
+function setAuthMode(mode) {
+  authMode = mode;
+  document.getElementById('loginTab').classList.toggle('active', mode === 'login');
+  document.getElementById('signupTab').classList.toggle('active', mode === 'signup');
+  document.getElementById('nameField').hidden = mode !== 'signup';
+  document.getElementById('authSubmit').textContent = mode === 'signup' ? 'Create account' : 'Login';
+  document.getElementById('authPassword').autocomplete = mode === 'signup' ? 'new-password' : 'current-password';
+  document.getElementById('resetPassword').hidden = mode === 'signup';
+  authMessage('');
+}
+function showWorkspace(user) {
+  document.getElementById('authGate').hidden = true;
+  document.getElementById('mainApp').style.display = '';
+  document.getElementById('signedInEmail').textContent = user.email || 'SIGNED IN';
+}
+function showAuth() {
+  document.getElementById('authGate').hidden = false;
+  document.getElementById('mainApp').style.display = 'none';
+}
+document.getElementById('authForm').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const email = document.getElementById('authEmail').value.trim();
+  const password = document.getElementById('authPassword').value;
+  const submit = document.getElementById('authSubmit');
+  submit.disabled = true;
+  submit.textContent = authMode === 'signup' ? 'Creating account…' : 'Signing in…';
+  authMessage('');
+  try {
+    if (authMode === 'signup') {
+      const fullName = document.getElementById('authName').value.trim();
+      const { data, error } = await adsmanagerSupabase.auth.signUp({
+        email, password,
+        options: {
+          data: { full_name: fullName },
+          emailRedirectTo: window.location.origin + window.location.pathname
+        }
+      });
+      if (error) throw error;
+      if (data.session) {
+        showWorkspace(data.user);
+      } else {
+        authMessage('Registration received. Check your email and tap the confirmation link. Then return here and log in.');
+      }
+    } else {
+      const { data, error } = await adsmanagerSupabase.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      showWorkspace(data.user);
+    }
+  } catch (error) {
+    authMessage(error.message || 'Authentication failed. Please try again.', true);
+  } finally {
+    submit.disabled = false;
+    submit.textContent = authMode === 'signup' ? 'Create account' : 'Login';
+  }
+});
+document.getElementById('resetPassword').addEventListener('click', async () => {
+  const email = document.getElementById('authEmail').value.trim();
+  if (!email) {
+    authMessage('Enter your email address first, then tap Forgot password.', true);
+    return;
+  }
+  try {
+    const { error } = await adsmanagerSupabase.auth.resetPasswordForEmail(email, {
+      redirectTo: window.location.origin + window.location.pathname
+    });
+    if (error) throw error;
+    authMessage('If an account exists for that address, a password-reset email has been sent.');
+  } catch (error) {
+    authMessage(error.message || 'Could not request a password reset.', true);
+  }
+});
+async function signOut() {
+  const { error } = await adsmanagerSupabase.auth.signOut();
+  if (error) { toast(error.message); return; }
+  showAuth();
+  setAuthMode('login');
+}
+adsmanagerSupabase.auth.onAuthStateChange((_event, session) => {
+  if (session?.user) showWorkspace(session.user);
+  else showAuth();
+});
+(async () => {
+  const { data, error } = await adsmanagerSupabase.auth.getSession();
+  if (error) authMessage(error.message, true);
+  if (data?.session?.user) showWorkspace(data.session.user);
+  else showAuth();
+})();
+
+</script>
+</body></html>
